@@ -1,0 +1,1 @@
+Reading files in 4096-byte chunks keeps memory usage low.

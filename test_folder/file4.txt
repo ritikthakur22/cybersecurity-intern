@@ -1,0 +1,1 @@
+Even a single bit change alters the entire hash output.

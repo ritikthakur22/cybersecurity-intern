@@ -1,0 +1,1 @@
+Always handle missing or unreadable files gracefully.
